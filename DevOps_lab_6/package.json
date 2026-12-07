@@ -1,0 +1,13 @@
+{
+  "name": "devops-lab6",
+  "version": "1.0.0",
+  "description": "Мінімальний проєкт для CI-пайплайна (практична робота №6)",
+  "main": "src/math.js",
+  "scripts": {
+    "test": "jest",
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
